@@ -686,4 +686,164 @@ max-width: 768px {
     }
 }
 
+/* =================================
+   ГРАФИК РАБОТЫ СПЕЦИАЛИСТОВ
+================================= */
+
+#specialists-schedule {
+    --schedule-blue: #203d78;
+    --schedule-border: #dce4f1;
+
+    padding: 65px 20px;
+    background: #f7f9fd;
+    color: #26344c;
+    font-family: Arial, sans-serif;
+}
+
+#specialists-schedule * {
+    box-sizing: border-box;
+}
+
+#specialists-schedule .schedule-container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+#specialists-schedule .schedule-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#specialists-schedule .schedule-heading h2 {
+    color: var(--schedule-blue);
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#specialists-schedule .schedule-heading p {
+    color: #748096;
+    font-size: 16px;
+}
+
+#specialists-schedule .schedule-table-wrap {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--schedule-border);
+    box-shadow: 0 8px 30px rgba(32, 61, 120, 0.08);
+}
+
+#specialists-schedule table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+#specialists-schedule thead {
+    background: var(--schedule-blue);
+    color: #fff;
+}
+
+#specialists-schedule th {
+    padding: 20px 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#specialists-schedule td {
+    padding: 19px 10px;
+    border-bottom: 1px solid var(--schedule-border);
+    font-size: 14px;
+}
+
+#specialists-schedule tbody tr:last-child td {
+    border-bottom: none;
+}
+
+#specialists-schedule tbody tr:hover {
+    background: #f5f8ff;
+}
+
+#specialists-schedule .cabinet {
+    color: var(--schedule-blue);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#specialists-schedule .specialist {
+    font-weight: 600;
+    color: #263b63;
+}
+
+#specialists-schedule .doctor-name {
+    font-weight: 600;
+    color: #26344c;
+}
+
+#specialists-schedule .day-off {
+    color: #a0a9b8;
+}
+
+#specialists-schedule .vacation {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #fff0ed;
+    color: #c45c4d;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#specialists-schedule .schedule-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 17px 20px;
+    background: #edf2fb;
+    border-radius: 12px;
+    color: #52627c;
+    font-size: 14px;
+}
+
+/* Адаптация для планшетов и телефонов */
+
+@media (max-width: 850px) {
+    #specialists-schedule {
+        padding: 45px 12px;
+    }
+
+    #specialists-schedule .schedule-heading h2 {
+        font-size: 26px;
+    }
+
+    #specialists-schedule .schedule-table-wrap {
+        overflow-x: auto;
+    }
+
+    #specialists-schedule table {
+        min-width: 900px;
+    }
+
+    #specialists-schedule th,
+    #specialists-schedule td {
+        padding: 14px 9px;
+    }
+}
+
+@media (max-width: 480px) {
+    #specialists-schedule .schedule-heading h2 {
+        font-size: 23px;
+    }
+
+    #specialists-schedule .schedule-heading p {
+        font-size: 14px;
+    }
+
+    #specialists-schedule .schedule-note {
+        font-size: 13px;
+    }
+}
+
 
