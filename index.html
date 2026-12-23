@@ -299,5 +299,289 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div> 
   <script src="script.js"></script>
+
+<style>
+/* График работы специалистов */
+#specialists-schedule {
+    --schedule-blue: #203d78;
+    --schedule-light: #f3f6fc;
+    --schedule-border: #dce4f1;
+    padding: 65px 20px;
+    background: #f7f9fd;
+    font-family: Arial, sans-serif;
+    color: #26344c;
+}
+
+#specialists-schedule * {
+    box-sizing: border-box;
+}
+
+#specialists-schedule .schedule-container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+#specialists-schedule .schedule-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#specialists-schedule .schedule-heading h2 {
+    color: var(--schedule-blue);
+    font-size: 34px;
+    margin: 0 0 12px;
+    font-weight: 700;
+}
+
+#specialists-schedule .schedule-heading p {
+    color: #748096;
+    font-size: 16px;
+    margin: 0;
+}
+
+#specialists-schedule .schedule-table-wrap {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(32, 61, 120, 0.08);
+    border: 1px solid var(--schedule-border);
+}
+
+#specialists-schedule table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+#specialists-schedule thead {
+    background: var(--schedule-blue);
+    color: #fff;
+}
+
+#specialists-schedule th {
+    padding: 20px 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#specialists-schedule td {
+    padding: 19px 10px;
+    border-bottom: 1px solid var(--schedule-border);
+    font-size: 14px;
+}
+
+#specialists-schedule tbody tr:last-child td {
+    border-bottom: none;
+}
+
+#specialists-schedule tbody tr:hover {
+    background: #f5f8ff;
+}
+
+#specialists-schedule .cabinet {
+    color: var(--schedule-blue);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#specialists-schedule .specialist {
+    font-weight: 600;
+    color: #263b63;
+}
+
+#specialists-schedule .doctor-name {
+    font-weight: 600;
+    color: #26344c;
+}
+
+#specialists-schedule .time {
+    white-space: nowrap;
+    color: #405675;
+    font-size: 13px;
+}
+
+#specialists-schedule .day-off {
+    color: #a0a9b8;
+}
+
+#specialists-schedule .vacation {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #fff0ed;
+    color: #c45c4d;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#specialists-schedule .schedule-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 17px 20px;
+    background: #edf2fb;
+    border-radius: 12px;
+    color: #52627c;
+    font-size: 14px;
+}
+
+/* Мобильная версия */
+@media (max-width: 850px) {
+    #specialists-schedule {
+        padding: 45px 12px;
+    }
+
+    #specialists-schedule .schedule-heading h2 {
+        font-size: 26px;
+    }
+
+    #specialists-schedule .schedule-table-wrap {
+        overflow-x: auto;
+    }
+
+    #specialists-schedule table {
+        min-width: 900px;
+    }
+
+    #specialists-schedule th,
+    #specialists-schedule td {
+        padding: 14px 9px;
+    }
+}
+
+@media (max-width: 480px) {
+    #specialists-schedule .schedule-heading h2 {
+        font-size: 23px;
+    }
+
+    #specialists-schedule .schedule-heading p {
+        font-size: 14px;
+    }
+}
+</style>
+
+<section id="specialists-schedule">
+
+    <div class="schedule-container">
+
+        <div class="schedule-heading">
+            <h2>График работы специалистов</h2>
+            <p>Расписание приёма специалистов по кабинетам</p>
+        </div>
+
+        <div class="schedule-table-wrap">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Кабинет</th>
+                        <th>Специалист</th>
+                        <th>ФИО</th>
+                        <th>ПН</th>
+                        <th>ВТ</th>
+                        <th>СР</th>
+                        <th>ЧТ</th>
+                        <th>ПТ</th>
+                        <th>СБ</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <!-- Кабинет 3 -->
+                    <tr>
+                        <td class="cabinet">3</td>
+                        <td class="specialist">Психиатр</td>
+                        <td class="doctor-name">Дохова<br>Мадина Валерьевна</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–16:00</td>
+                    </tr>
+
+                    <!-- Кабинет 5 -->
+                    <tr>
+                        <td class="cabinet">5</td>
+                        <td class="specialist">Психиатр</td>
+                        <td class="doctor-name">Лах...<br>Оксана Евгеньевна</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="time">08:00–16:00</td>
+                    </tr>
+
+                    <!-- Кабинет 6 -->
+                    <tr>
+                        <td class="cabinet">6</td>
+                        <td class="specialist">Психиатр</td>
+                        <td class="doctor-name">Караева<br>Алина Олеговна</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="day-off">—</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="day-off">—</td>
+                        <td class="time">08:00–17:48</td>
+                        <td class="day-off">—</td>
+                    </tr>
+
+                    <!-- Кабинет 7 -->
+                    <tr>
+                        <td class="cabinet">7</td>
+                        <td class="specialist">Психолог</td>
+                        <td class="doctor-name">Кудалиева<br>Залина Хасанбиевна</td>
+                        <td class="time">08:00–14:42</td>
+                        <td class="time">08:00–14:42</td>
+                        <td class="time">08:00–14:42</td>
+                        <td class="time">08:00–14:42</td>
+                        <td class="time">08:00–14:42</td>
+                        <td class="day-off">—</td>
+                    </tr>
+
+                    <!-- Кабинет 10 -->
+                    <tr>
+                        <td class="cabinet">10</td>
+                        <td class="specialist">Логопед</td>
+                        <td class="doctor-name">Тхакумашева<br>Елена Юрьевна</td>
+                        <td class="time">08:00–18:30</td>
+                        <td class="time">08:00–18:30</td>
+                        <td class="time">08:00–18:30</td>
+                        <td class="time">08:00–18:30</td>
+                        <td class="time">08:00–18:30</td>
+                        <td class="time">08:00–16:00</td>
+                    </tr>
+
+                    <!-- Кабинет 13 -->
+                    <tr>
+                        <td class="cabinet">13</td>
+                        <td class="specialist">Психиатр-нарколог</td>
+                        <td class="doctor-name">Нагорная<br>Татьяна Ивановна</td>
+                        <td><span class="vacation">Отпуск</span></td>
+                        <td class="day-off">—</td>
+                        <td class="day-off">—</td>
+                        <td class="day-off">—</td>
+                        <td class="day-off">—</td>
+                        <td class="day-off">—</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+
+        <div class="schedule-note">
+            <span>ℹ️</span>
+            <span>
+                Время указано согласно утверждённому графику работы.
+                Приём специалистов осуществляется по предварительной записи.
+            </span>
+        </div>
+
+    </div>
+
+</section>
 </body>
 </html>
