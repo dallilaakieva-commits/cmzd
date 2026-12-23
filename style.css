@@ -845,5 +845,26 @@ max-width: 768px {
         font-size: 13px;
     }
 }
+.call-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    background: #ffffff;
+    color: #203d78;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 30px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
 
-
+.call-button:hover {
+    background: #e9effa;
+    transform: translateY(-2px);
+}
+.back-to-top {
+    cursor: pointer;
+    z-index: 9999;
+}

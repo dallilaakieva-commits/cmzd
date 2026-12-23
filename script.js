@@ -113,3 +113,18 @@ if (newsSlider) {
     startNewsTimer();
 }
 });
+// Кнопка прокрутки страницы наверх
+document.addEventListener("DOMContentLoaded", function () {
+
+    const topButton = document.querySelector("#backToTop");
+
+    if (topButton) {
+        topButton.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    }
+
+});
